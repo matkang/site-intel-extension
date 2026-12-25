@@ -1,0 +1,20 @@
+{
+  "name": "site-intel-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site Intel & Security Inspector — Manifest V3 browser extension for Firefox (AMO) and Chrome.",
+  "type": "module",
+  "scripts": {
+    "icons": "python3 scripts/generate_icons.py",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "npm run build && web-ext lint --source-dir dist --self-hosted",
+    "package": "npm run build && node scripts/package.mjs",
+    "check": "npm run build && node --test tests/*.test.mjs && web-ext lint --source-dir dist --self-hosted && node scripts/package.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "web-ext": "^10.10.0"
+  }
+}

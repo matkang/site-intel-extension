@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Site Intel & Security Inspector",
+  "short_name": "Site Intel",
+  "version": "1.0.0",
+  "description": "Inspect any site's security grade, tech stack, WHOIS/DNS and brand assets from the toolbar. Powered by Minjae Nova APIs.",
+  "author": "Minjae Nova",
+  "homepage_url": "https://github.com/matkang/site-intel-extension",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Site Intel & Security Inspector",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://tech-stack-detector-api.minjae-nova.workers.dev/*",
+    "https://web-security-audit-api.minjae-nova.workers.dev/*",
+    "https://domain-rdap-whois-api.minjae-nova.workers.dev/*",
+    "https://brand-intel-api.minjae-nova.workers.dev/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' https: data:; style-src 'self'; connect-src https://tech-stack-detector-api.minjae-nova.workers.dev https://web-security-audit-api.minjae-nova.workers.dev https://domain-rdap-whois-api.minjae-nova.workers.dev https://brand-intel-api.minjae-nova.workers.dev"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "site-intel-inspector@minjaenova.dev",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

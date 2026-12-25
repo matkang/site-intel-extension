@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "domain": "stripe.com",
+  "tld": "com",
+  "public_suffix": "com",
+  "registered": true,
+  "rdap_supported": true,
+  "rdap_server": "https://rdap.verisign.com/com/v1/",
+  "source": "rdap",
+  "registrar": {
+    "name": "SafeNames Ltd.",
+    "iana_id": "447",
+    "abuse_email": "abuse@safenames.net",
+    "abuse_phone": "+44.1908200022",
+    "url": "http://www.safenames.net"
+  },
+  "dates": {
+    "created_at": "1995-09-12T04:00:00.000Z",
+    "updated_at": "2025-10-01T01:39:51.000Z",
+    "expires_at": "2027-09-11T04:00:00.000Z",
+    "domain_age_days": 11427,
+    "days_until_expiry": 259,
+    "expiring_soon": false
+  },
+  "status": [
+    "client delete prohibited",
+    "client transfer prohibited",
+    "client update prohibited",
+    "server delete prohibited",
+    "server transfer prohibited",
+    "server update prohibited"
+  ],
+  "transfer_locked": true,
+  "nameservers": [
+    "ns-1087.awsdns-07.org",
+    "ns-1882.awsdns-43.co.uk",
+    "ns-423.awsdns-52.com",
+    "ns-705.awsdns-24.net"
+  ],
+  "dnssec": {
+    "delegation_signed": false
+  },
+  "registrant": {
+    "organization": null,
+    "country": null,
+    "redacted": true
+  },
+  "registrar_rdap_url": "https://rdap.safenames.legal/rdap/domain/STRIPE.COM",
+  "processing_ms": 418
+}

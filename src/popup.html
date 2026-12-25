@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Site Intel &amp; Security Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="icons/icon-48.png" width="22" height="22" alt="" />
+        <div class="brand-text">
+          <span class="brand-name">Site Intel</span>
+          <span class="brand-sub">Security Inspector</span>
+        </div>
+      </div>
+      <div class="target" id="target" title="">
+        <span class="target-label">Target</span>
+        <span class="target-domain" id="target-domain">—</span>
+      </div>
+      <button class="icon-btn" id="refresh" type="button" title="Re-run inspection" aria-label="Re-run inspection">↻</button>
+    </header>
+
+    <form class="lookup" id="lookup" autocomplete="off" novalidate>
+      <label class="sr-only" for="domain-input">Domain to inspect</label>
+      <input id="domain-input" name="domain" type="text" placeholder="Inspect any domain, e.g. stripe.com" spellcheck="false" autocomplete="off" />
+      <button class="btn btn-primary" id="inspect" type="submit">Inspect</button>
+    </form>
+    <p class="notice" id="notice" role="status" hidden></p>
+
+    <nav class="tabs" role="tablist" aria-label="Inspection results">
+      <button class="tab" id="tab-security" role="tab" type="button" aria-controls="panel" aria-selected="true" data-tab="security">Security</button>
+      <button class="tab" id="tab-tech" role="tab" type="button" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="tech">Tech Stack</button>
+      <button class="tab" id="tab-whois" role="tab" type="button" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="whois">WHOIS / DNS</button>
+      <button class="tab" id="tab-brand" role="tab" type="button" aria-controls="panel" aria-selected="false" tabindex="-1" data-tab="brand">Brand</button>
+    </nav>
+
+    <main class="panel" id="panel" role="tabpanel" aria-labelledby="tab-security" tabindex="0"></main>
+
+    <footer class="footer">
+      <button class="btn" id="copy-json" type="button" disabled>Copy JSON</button>
+      <a class="btn" id="full-report" href="https://saas-audit-tools.minjae-nova.workers.dev/" target="_blank" rel="noopener noreferrer">Full Web Report</a>
+      <a class="btn btn-accent" id="api-key" href="https://rapidapi.com/user/minjaenova" target="_blank" rel="noopener noreferrer">Get API Key (RapidAPI)</a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

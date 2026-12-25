@@ -1,0 +1,355 @@
+{
+  "success": true,
+  "domain": "stripe.com",
+  "final_url": "https://stripe.com/",
+  "http_status": 200,
+  "redirected": false,
+  "technologies": [
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "cdn_hosting",
+      "confidence": "high",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "header:cf-ray",
+          "match": "cf-ray: a6fb2b259ef9b9e3-IAD"
+        },
+        {
+          "signal": "header:server",
+          "match": "server: cloudflare"
+        },
+        {
+          "signal": "header:cf-cache-status",
+          "match": "cf-cache-status: DYNAMIC"
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "ecommerce_payments",
+      "confidence": "high",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "html:markup",
+          "match": "…ref=\"https://images.stripeassets.com\" crossorigin> <link…"
+        },
+        {
+          "signal": "dns:txt",
+          "match": "stripe-verification=82ce82470fb8324e19fa65abdb6fd370da5a8f90bba09712f259760f625d0790"
+        }
+      ]
+    },
+    {
+      "id": "google-search-console",
+      "name": "Google Search Console",
+      "category": "analytics_observability",
+      "confidence": "high",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "google-site-verification=NLkFgZLHeVMVYlR3t1UZC9_1LzmqCAefJyNDs6ZQqBA"
+        },
+        {
+          "signal": "html:meta_google_site_verification",
+          "match": "meta google-site-verification"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-entra-id",
+      "name": "Microsoft Entra ID",
+      "category": "auth_identity",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "MS=ms80697640"
+        }
+      ]
+    },
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace",
+      "category": "email_infrastructure",
+      "confidence": "high",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:mx",
+          "match": "aspmx.l.google.com"
+        }
+      ]
+    },
+    {
+      "id": "amazon-route-53",
+      "name": "Amazon Route 53",
+      "category": "dns_provider",
+      "confidence": "high",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:ns",
+          "match": "ns-1087.awsdns-07.org"
+        }
+      ]
+    },
+    {
+      "id": "facebook-domain-verification",
+      "name": "Meta Domain Verification",
+      "category": "ads_pixels",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "html:meta_facebook_domain_verification",
+          "match": "meta facebook-domain-verification"
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "anthropic-domain-verification-zk7x9c=QfN52ECybLPUWh51R9pKF0QO3"
+        }
+      ]
+    },
+    {
+      "id": "apple-business",
+      "name": "Apple (domain verification)",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "apple-domain-verification=8kIS0gmJTvILWQuI"
+        }
+      ]
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "atlassian-domain-verification=upLp21qQgja1aHG2gnAb1AmXRqb/zG0UK1a0n3zTSXZg5DgOSttR3i5uzA3T9Cdk"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "canva-site-verification=xLypn0D9XANRy-lbwcMfHA"
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "docker-verification=ccde1a0d-8d2c-44b5-9d20-6c4e19113fc9"
+        }
+      ]
+    },
+    {
+      "id": "docusign",
+      "name": "DocuSign",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "docusign=4a93db58-af07-4632-a881-b569d41a6c57"
+        }
+      ]
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "linear-domain-verification=prudk75mtrrj"
+        }
+      ]
+    },
+    {
+      "id": "facebook-business",
+      "name": "Meta Business (domain verification)",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "facebook-domain-verification=m7id9rt8ehlgcg9tt2yggbsi6gro7i"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "notion-domain-verification=RiTcKyty6EM1QnZKSBkHQd7P12GPzeu8CWryKmiLPJv"
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "business_saas",
+      "confidence": "medium",
+      "version": null,
+      "evidence": [
+        {
+          "signal": "dns:txt",
+          "match": "openai-domain-verification=dv-9tiBE20GDN0Td9lCfVtA3DwG"
+        }
+      ]
+    }
+  ],
+  "technology_count": 17,
+  "categories_detected": [
+    "cdn_hosting",
+    "ecommerce_payments",
+    "analytics_observability",
+    "auth_identity",
+    "email_infrastructure",
+    "dns_provider",
+    "ads_pixels",
+    "business_saas"
+  ],
+  "by_category": {
+    "cdn_hosting": [
+      "cloudflare"
+    ],
+    "ecommerce_payments": [
+      "stripe"
+    ],
+    "analytics_observability": [
+      "google-search-console"
+    ],
+    "auth_identity": [
+      "microsoft-entra-id"
+    ],
+    "email_infrastructure": [
+      "google-workspace"
+    ],
+    "dns_provider": [
+      "amazon-route-53"
+    ],
+    "ads_pixels": [
+      "facebook-domain-verification"
+    ],
+    "business_saas": [
+      "anthropic",
+      "apple-business",
+      "atlassian",
+      "canva",
+      "docker",
+      "docusign",
+      "linear",
+      "facebook-business",
+      "notion",
+      "openai"
+    ]
+  },
+  "saas_signals": {
+    "uses_stripe": true,
+    "uses_shopify": false,
+    "uses_hubspot": false,
+    "uses_intercom": false,
+    "uses_ga4": false,
+    "uses_cloudflare": true,
+    "uses_vercel": false,
+    "uses_nextjs": false,
+    "uses_wordpress": false
+  },
+  "signals": {
+    "response_headers": [
+      "cf-cache-status",
+      "cf-ray",
+      "connection",
+      "content-security-policy",
+      "content-type",
+      "cross-origin-opener-policy",
+      "cross-origin-opener-policy-report-only",
+      "date",
+      "referrer-policy",
+      "report-to",
+      "reporting-endpoints",
+      "server",
+      "strict-transport-security",
+      "transfer-encoding",
+      "vary",
+      "x-content-type-options",
+      "x-frame-options",
+      "x-mkt-cache",
+      "x-stripe-proxy-response",
+      "x-stripe-server-rpc-duration-micros",
+      "x-wc"
+    ],
+    "cookie_names": [
+      "cid"
+    ],
+    "script_count": 1,
+    "meta_generator": null,
+    "html_bytes": 450901,
+    "html_truncated": false
+  },
+  "dns": {
+    "queried": true,
+    "complete": true,
+    "mx": [
+      "aspmx.l.google.com",
+      "alt1.aspmx.l.google.com",
+      "alt2.aspmx.l.google.com",
+      "aspmx2.googlemail.com",
+      "aspmx3.googlemail.com"
+    ],
+    "ns": [
+      "ns-1087.awsdns-07.org",
+      "ns-1882.awsdns-43.co.uk",
+      "ns-423.awsdns-52.com",
+      "ns-705.awsdns-24.net"
+    ],
+    "txt_count": 41
+  },
+  "cached": false,
+  "processing_ms": 44
+}

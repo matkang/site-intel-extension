@@ -1,0 +1,524 @@
+{
+  "success": true,
+  "domain": "stripe.com",
+  "mode": "full",
+  "security_score": 81,
+  "grade": "A",
+  "headers_score": 80,
+  "headers_grade": "A",
+  "score_breakdown": {
+    "headers_transport_weight": 0.85,
+    "dns_certificate_disclosure_weight": 0.15,
+    "infrastructure_points": 13,
+    "infrastructure_max": 15
+  },
+  "response": {
+    "source": "https",
+    "status": 200,
+    "final_url": "https://stripe.com/",
+    "headers": {
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "content-security-policy": "base-uri 'none'; child-src 'none'; connect-src https://c.increment.com https://c.stripe.dev https://c.stripe.global https://c.stripe.partners blob: https://b.stripecdn.com https://errors.stripe.com https://ext.stripe.com https://r.stripe.com https://stripe-images.s3.us-west-1.amazonaws.com https://stripe.com 'self'; default-src 'none'; font-src https://b.stripecdn.com 'self'; form-action https://stripe.com 'self'; frame-ancestors https://app.contentful.com 'self'; frame-src https://b.stripecdn.com https://js.stripe.com https://support-conversations.stripe.com 'self'; img-src data: https://assets.ctfassets.net https://assets.stripeassets.com https://b.stripecdn.com https://images.ctfassets.net https://images.stripeassets.com 'self'; manifest-src 'none'; media-src https://assets.ctfassets.net https://assets.stripeassets.com https://b.stripecdn.com https://videos.ctfassets.net https://videos.stripeassets.com 'self'; object-src 'none'; script-src https://b.stripecdn.com https://js.stripe.com 'self' 'sha256-3aWvb9tRBjmz1OjR3n7mwiTm94+s4iki4mMZF82asmc=' 'sha256-5LtzXhT7UFn+GqP5pKEMGL08UNZsrzANHFEBW/mQHGw=' 'sha256-beLzNcen8LrazzSCRjAapoIMTgJI0osPWGNSX7aK6lc=' 'sha256-cCM0Z4lzGkzQnmbdVw+ouz0JRawyaKcZ4yiqzqYS7ek=' 'sha256-vTifGUJH6hJYTvstw4xJ4xfr/vE0ELkOV4GpCumyqfg=' 'sha256-KxhSaxKB5RFTQsqfRwp+zG7iLjvMrTAySqnSvWlqct0=' 'sha256-tMuJ8c00j54yuxogrdIJeGhNVB350dc56i969XRz/Mc=' 'sha256-aEFSvCaVnb2wNwuO3IzA8J44RdTKt6vms9beA7BcCYg=' 'sha256-0SWEc2BfR2o77i2vUiNNIrFKQkjc2Ujsr2hlfZ6oUek=' 'sha256-++XO0UzhS9XkPcAXD939+/NfpH8YUO8EoIgEQerdgxY=' 'report-sample'; style-src https://b.stripecdn.com 'self' 'unsafe-inline'; worker-src https://b.stripecdn.com 'self'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=06clfQab1BmNf9sprqPmYa1vgXDe2KKWMzZoWT-CGIs6SWPbVvnGx8_lap1XisM%3D; report-to csp",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "cross-origin-opener-policy": "same-origin-allow-popups; report-to=\"wsp_coop\"",
+      "server": "cloudflare",
+      "content-type": "text/html; charset=utf-8"
+    }
+  },
+  "https": {
+    "url": "https://stripe.com/",
+    "reachable": true,
+    "status": 200,
+    "final_url": "https://stripe.com/",
+    "final_host": "stripe.com",
+    "hops": [
+      {
+        "url": "https://stripe.com/",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "hop_count": 0,
+    "error": null,
+    "blocked_redirect": null,
+    "downgraded_to_http": false
+  },
+  "redirect_chain": {
+    "http_url": "http://stripe.com/",
+    "http_reachable": true,
+    "http_status": 301,
+    "redirects": true,
+    "hops": [
+      {
+        "url": "http://stripe.com/",
+        "status": 301,
+        "location": "https://stripe.com/"
+      },
+      {
+        "url": "https://stripe.com/",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "hop_count": 1,
+    "final_url": "https://stripe.com/",
+    "final_status": 200,
+    "upgrades_to_https": true,
+    "https_enforced": true,
+    "enforcement": "enforced",
+    "permanent_redirect": true,
+    "error": null,
+    "blocked_redirect": null
+  },
+  "security_headers": {
+    "strict_transport_security": {
+      "present": true,
+      "raw": "max-age=63072000; includeSubDomains; preload",
+      "max_age": 63072000,
+      "max_age_days": 730,
+      "max_age_ok": true,
+      "include_subdomains": true,
+      "preload": true,
+      "valid": true
+    },
+    "content_security_policy": {
+      "present": true,
+      "raw": "base-uri 'none'; child-src 'none'; connect-src https://c.increment.com https://c.stripe.dev https://c.stripe.global https://c.stripe.partners blob: https://b.stripecdn.com https://errors.stripe.com https://ext.stripe.com https://r.stripe.com https://stripe-images.s3.us-west-1.amazonaws.com https://stripe.com 'self'; default-src 'none'; font-src https://b.stripecdn.com 'self'; form-action https://stripe.com 'self'; frame-ancestors https://app.contentful.com 'self'; frame-src https://b.stripecdn.com https://js.stripe.com https://support-conversations.stripe.com 'self'; img-src data: https://assets.ctfassets.net https://assets.stripeassets.com https://b.stripecdn.com https://images.ctfassets.net https://images.stripeassets.com 'self'; manifest-src 'none'; media-src https://assets.ctfassets.net https://assets.stripeassets.com https://b.stripecdn.com https://videos.ctfassets.net https://videos.stripeassets.com 'self'; object-src 'none'; script-src https://b.stripecdn.com https://js.stripe.com 'self' 'sha256-3aWvb9tRBjmz1OjR3n7mwiTm94+s4iki4mMZF82asmc=' 'sha256-5LtzXhT7UFn+GqP5pKEMGL08UNZsrzANHFEBW/mQHGw=' 'sha256-beLzNcen8LrazzSCRjAapoIMTgJI0osPWGNSX7aK6lc=' 'sha256-cCM0Z4lzGkzQnmbdVw+ouz0JRawyaKcZ4yiqzqYS7ek=' 'sha256-vTifGUJH6hJYTvstw4xJ4xfr/vE0ELkOV4GpCumyqfg=' 'sha256-KxhSaxKB5RFTQsqfRwp+zG7iLjvMrTAySqnSvWlqct0=' 'sha256-tMuJ8c00j54yuxogrdIJeGhNVB350dc56i969XRz/Mc=' 'sha256-aEFSvCaVnb2wNwuO3IzA8J44RdTKt6vms9beA7BcCYg=' 'sha256-0SWEc2BfR2o77i2vUiNNIrFKQkjc2Ujsr2hlfZ6oUek=' 'sha256-++XO0UzhS9XkPcAXD939+/NfpH8YUO8EoIgEQerdgxY=' 'report-sample'; style-src https://b.stripecdn.com 'self' 'unsafe-inline'; worker-src https://b.stripecdn.com 'self'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=06clfQab1BmNf9sprqPmYa1vgXDe2KKWMzZoWT-CGIs6SWPbVvnGx8_lap1XisM%3D; report-to csp",
+      "report_only_present": false,
+      "policy_count": 1,
+      "directives": {
+        "base-uri": [
+          "'none'"
+        ],
+        "child-src": [
+          "'none'"
+        ],
+        "connect-src": [
+          "https://c.increment.com",
+          "https://c.stripe.dev",
+          "https://c.stripe.global",
+          "https://c.stripe.partners",
+          "blob:",
+          "https://b.stripecdn.com",
+          "https://errors.stripe.com",
+          "https://ext.stripe.com",
+          "https://r.stripe.com",
+          "https://stripe-images.s3.us-west-1.amazonaws.com",
+          "https://stripe.com",
+          "'self'"
+        ],
+        "default-src": [
+          "'none'"
+        ],
+        "font-src": [
+          "https://b.stripecdn.com",
+          "'self'"
+        ],
+        "form-action": [
+          "https://stripe.com",
+          "'self'"
+        ],
+        "frame-ancestors": [
+          "https://app.contentful.com",
+          "'self'"
+        ],
+        "frame-src": [
+          "https://b.stripecdn.com",
+          "https://js.stripe.com",
+          "https://support-conversations.stripe.com",
+          "'self'"
+        ],
+        "img-src": [
+          "data:",
+          "https://assets.ctfassets.net",
+          "https://assets.stripeassets.com",
+          "https://b.stripecdn.com",
+          "https://images.ctfassets.net",
+          "https://images.stripeassets.com",
+          "'self'"
+        ],
+        "manifest-src": [
+          "'none'"
+        ],
+        "media-src": [
+          "https://assets.ctfassets.net",
+          "https://assets.stripeassets.com",
+          "https://b.stripecdn.com",
+          "https://videos.ctfassets.net",
+          "https://videos.stripeassets.com",
+          "'self'"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "script-src": [
+          "https://b.stripecdn.com",
+          "https://js.stripe.com",
+          "'self'",
+          "'sha256-3aWvb9tRBjmz1OjR3n7mwiTm94+s4iki4mMZF82asmc='",
+          "'sha256-5LtzXhT7UFn+GqP5pKEMGL08UNZsrzANHFEBW/mQHGw='",
+          "'sha256-beLzNcen8LrazzSCRjAapoIMTgJI0osPWGNSX7aK6lc='",
+          "'sha256-cCM0Z4lzGkzQnmbdVw+ouz0JRawyaKcZ4yiqzqYS7ek='",
+          "'sha256-vTifGUJH6hJYTvstw4xJ4xfr/vE0ELkOV4GpCumyqfg='",
+          "'sha256-KxhSaxKB5RFTQsqfRwp+zG7iLjvMrTAySqnSvWlqct0='",
+          "'sha256-tMuJ8c00j54yuxogrdIJeGhNVB350dc56i969XRz/Mc='",
+          "'sha256-aEFSvCaVnb2wNwuO3IzA8J44RdTKt6vms9beA7BcCYg='",
+          "'sha256-0SWEc2BfR2o77i2vUiNNIrFKQkjc2Ujsr2hlfZ6oUek='",
+          "'sha256-++XO0UzhS9XkPcAXD939+/NfpH8YUO8EoIgEQerdgxY='",
+          "'report-sample'"
+        ],
+        "style-src": [
+          "https://b.stripecdn.com",
+          "'self'",
+          "'unsafe-inline'"
+        ],
+        "worker-src": [
+          "https://b.stripecdn.com",
+          "'self'"
+        ],
+        "upgrade-insecure-requests": [],
+        "report-uri": [
+          "https://q.stripe.com/csp-violation?q=06clfQab1BmNf9sprqPmYa1vgXDe2KKWMzZoWT-CGIs6SWPbVvnGx8_lap1XisM%3D"
+        ],
+        "report-to": [
+          "csp"
+        ]
+      },
+      "directive_count": 18,
+      "unsafe_inline": false,
+      "unsafe_inline_style": true,
+      "unsafe_inline_ignored_due_to_nonce_or_hash": false,
+      "unsafe_eval": false,
+      "wildcard": false,
+      "wildcard_sources": [],
+      "frame_ancestors": [
+        "https://app.contentful.com",
+        "'self'"
+      ],
+      "frame_ancestors_restrictive": true,
+      "object_src_restricted": true,
+      "base_uri_restricted": true,
+      "has_nonce_or_hash": true,
+      "strict_dynamic": false,
+      "upgrade_insecure_requests": true
+    },
+    "x_frame_options": {
+      "present": true,
+      "raw": "SAMEORIGIN",
+      "value": "SAMEORIGIN",
+      "valid": true,
+      "superseded_by_csp_frame_ancestors": true,
+      "protected": true
+    },
+    "x_content_type_options": {
+      "present": true,
+      "raw": "nosniff",
+      "nosniff": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "raw": "no-referrer-when-downgrade",
+      "effective": "no-referrer-when-downgrade",
+      "classification": "weak"
+    },
+    "permissions_policy": {
+      "present": false,
+      "raw": null,
+      "legacy_feature_policy": null,
+      "features": {},
+      "restricted_features": [],
+      "unrestricted_features": []
+    },
+    "cross_origin_opener_policy": {
+      "present": true,
+      "raw": "same-origin-allow-popups; report-to=\"wsp_coop\"",
+      "value": "same-origin-allow-popups",
+      "isolating": true
+    },
+    "cross_origin_embedder_policy": {
+      "present": false,
+      "raw": null,
+      "value": null,
+      "isolating": false
+    },
+    "cross_origin_resource_policy": {
+      "present": false,
+      "raw": null,
+      "value": null,
+      "valid": false
+    }
+  },
+  "cors": {
+    "probe_origin": "https://cors-probe.security-audit.example",
+    "allow_origin": null,
+    "allow_credentials": null,
+    "vary_includes_origin": false,
+    "reflects_arbitrary_origin": false,
+    "wildcard": false,
+    "misconfigured": false,
+    "status": "not_enabled"
+  },
+  "information_leakage": {
+    "server": "cloudflare",
+    "server_exposes_version": false,
+    "x_powered_by": null,
+    "x_aspnet_version": null,
+    "x_aspnetmvc_version": null,
+    "via": null,
+    "x_generator": null,
+    "leaks_version": false,
+    "leaks_technology": false,
+    "items": [
+      {
+        "header": "Server",
+        "value": "cloudflare",
+        "exposes_version": false
+      }
+    ]
+  },
+  "cookies": {
+    "count": 1,
+    "active_count": 1,
+    "cookies": [
+      {
+        "name": "cid",
+        "prefix": null,
+        "secure": true,
+        "httponly": false,
+        "samesite": "Lax",
+        "partitioned": false,
+        "max_age": 7776000,
+        "expires": null,
+        "domain_attribute": "stripe.com",
+        "path": "/",
+        "issues": [
+          "missing_httponly"
+        ],
+        "deletion": false
+      }
+    ],
+    "missing_secure": [],
+    "missing_httponly": [
+      "cid"
+    ],
+    "missing_samesite": [],
+    "all_secure": true,
+    "note": "Cookie values are never returned; only cookie names and attributes are reported."
+  },
+  "dns": {
+    "caa": {
+      "configured": true,
+      "queried_name": "stripe.com",
+      "inherited_from": null,
+      "records": [
+        {
+          "flags": 0,
+          "tag": "iodef",
+          "value": "mailto:caa-violations@stripe.com",
+          "ttl": 3600
+        },
+        {
+          "flags": 0,
+          "tag": "issue",
+          "value": "amazon.com",
+          "ttl": 3600
+        },
+        {
+          "flags": 0,
+          "tag": "issue",
+          "value": "digicert.com",
+          "ttl": 3600
+        },
+        {
+          "flags": 0,
+          "tag": "issue",
+          "value": "visa.com",
+          "ttl": 3600
+        }
+      ],
+      "authorized_cas": [
+        "amazon.com",
+        "digicert.com",
+        "visa.com"
+      ],
+      "authorized_wildcard_cas": [],
+      "iodef": [
+        "mailto:caa-violations@stripe.com"
+      ],
+      "critical_flag_set": false,
+      "issuance_forbidden": false,
+      "denies_all_issuance": false
+    },
+    "dnssec": {
+      "checked_name": "stripe.com",
+      "enabled": false,
+      "validated": false,
+      "dnskey_present": false,
+      "source": "cloudflare-dns.com DoH (AD flag / DNSKEY)"
+    },
+    "dmarc": {
+      "present": true,
+      "record": "v=DMARC1; p=reject; pct=100; fo=1; rua=mailto:dmarc-reports@stripe.com; ruf=mailto:dmarc-forensics@stripe.com;",
+      "policy": "reject",
+      "policy_valid": true,
+      "subdomain_policy": null,
+      "pct": 100,
+      "rua": "mailto:dmarc-reports@stripe.com",
+      "multiple_records": false,
+      "queried_name": "_dmarc.stripe.com",
+      "inherited_from_organizational_domain": false
+    },
+    "status": "ok"
+  },
+  "certificate_transparency": {
+    "ct_status": "ok",
+    "source": "certspotter (SSLMate CT log search)",
+    "total_logged_certificates": 55,
+    "active_certificates": 55,
+    "unique_names": 3,
+    "latest_issuer": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "latest_certificate": {
+      "common_name": "*.stripe.com",
+      "issuer": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "not_before": "2026-12-24T00:00:00.000Z",
+      "not_after": "2027-07-10T23:59:59.000Z",
+      "serial_number": null
+    },
+    "earliest_expiry": "2026-12-30T23:59:59.000Z",
+    "latest_expiry": "2027-07-10T23:59:59.000Z",
+    "nearest_active_expiry": "2026-12-30T23:59:59.000Z",
+    "days_until_nearest_expiry": 5,
+    "days_until_latest_active_expiry": 197,
+    "latest_active_expiry": "2027-07-10T23:59:59.000Z",
+    "wildcard_present": true,
+    "active_wildcard_present": true,
+    "issuers": [
+      {
+        "issuer": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+        "count": 13
+      },
+      {
+        "issuer": "C=US, O=\"DigiCert, Inc.\", CN=DigiCert G5 TLS RSA4096 SHA384 2021 CA1",
+        "count": 12
+      },
+      {
+        "issuer": "C=US, O=\"DigiCert, Inc.\", CN=DigiCert G5 TLS ECC SHA384 2021 CA1",
+        "count": 9
+      },
+      {
+        "issuer": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+        "count": 9
+      },
+      {
+        "issuer": "C=US, O=DigiCert Inc, CN=DigiCert EV RSA CA G2",
+        "count": 7
+      }
+    ],
+    "sample_names": [
+      "*.stripe.com",
+      "stripe.com",
+      "www.stripe.com"
+    ],
+    "fallback_from": {
+      "source": "crt.sh",
+      "reason": "crt.sh timed out after 3500 ms"
+    }
+  },
+  "security_txt": {
+    "present": true,
+    "url": "https://stripe.com/.well-known/security.txt",
+    "final_url": "https://stripe.com/.well-known/security.txt",
+    "served_over_https": true,
+    "content_type": "text/plain; charset=utf-8",
+    "content_type_ok": true,
+    "redirected": false,
+    "parsed": true,
+    "looks_like_html": false,
+    "valid": true,
+    "contact": [
+      "https://hackerone.com/stripe"
+    ],
+    "expires": "2026-12-31T23:59:00.000Z",
+    "expires_iso": "2026-12-31T23:59:00.000Z",
+    "expired": false,
+    "days_until_expiry": 6,
+    "encryption": [],
+    "policy": [
+      "https://hackerone.com/stripe#overview"
+    ],
+    "acknowledgments": [
+      "https://hackerone.com/stripe/thanks"
+    ],
+    "canonical": [
+      "https://stripe.com/.well-known/security.txt"
+    ],
+    "preferred_languages": "en",
+    "hiring": [
+      "https://stripe.com/careers"
+    ],
+    "csaf": [],
+    "unknown_fields": [],
+    "signed": false,
+    "issues": [],
+    "canonical_matches": true
+  },
+  "findings": [
+    {
+      "severity": "low",
+      "category": "headers",
+      "check": "referrer_policy",
+      "message": "Referrer-Policy 'no-referrer-when-downgrade' is weak and may leak full URLs.",
+      "recommendation": "Use 'strict-origin-when-cross-origin', 'strict-origin', 'same-origin' or 'no-referrer'."
+    },
+    {
+      "severity": "low",
+      "category": "headers",
+      "check": "permissions_policy",
+      "message": "Permissions-Policy header is missing.",
+      "recommendation": "Add a Permissions-Policy that disables unused browser features, e.g. 'camera=(), microphone=(), geolocation=()'."
+    },
+    {
+      "severity": "low",
+      "category": "cookies",
+      "check": "cookie_httponly",
+      "message": "Cookie 'cid' is missing the HttpOnly flag.",
+      "recommendation": "Add HttpOnly to cookies that do not need to be read by JavaScript (especially session cookies)."
+    },
+    {
+      "severity": "info",
+      "category": "headers",
+      "check": "cross_origin_resource_policy",
+      "message": "Cross-Origin-Resource-Policy header is missing.",
+      "recommendation": "Consider 'Cross-Origin-Resource-Policy: same-origin' or 'same-site' for sensitive resources."
+    },
+    {
+      "severity": "info",
+      "category": "headers",
+      "check": "cross_origin_embedder_policy",
+      "message": "Cross-Origin-Embedder-Policy header is missing (only needed for cross-origin isolation).",
+      "recommendation": "Set 'Cross-Origin-Embedder-Policy: require-corp' only if cross-origin isolation is required."
+    },
+    {
+      "severity": "info",
+      "category": "dns",
+      "check": "dnssec",
+      "message": "DNSSEC is not enabled for stripe.com.",
+      "recommendation": "Enable DNSSEC at your DNS provider and registrar to protect against DNS spoofing."
+    }
+  ],
+  "findings_summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 3,
+    "info": 3
+  },
+  "dns_resolution": {
+    "checked": true,
+    "address_count": 2
+  },
+  "cached": false,
+  "processing_ms": 3537
+}
